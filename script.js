@@ -1,0 +1,1 @@
+function callNow(){alert('Call Now: +1-800-123-4567')}
